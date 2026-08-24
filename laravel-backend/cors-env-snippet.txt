@@ -1,0 +1,11 @@
+# .env de Laravel (agregar o revisar)
+
+RECAPTCHA_SITE_KEY=tu_site_key
+RECAPTCHA_SECRET_KEY=tu_secret_key
+ZOHO_BOOKING_URL=https://tu-url-de-zoho
+
+# CORS: en config/cors.php agrega el dominio de Netlify/Vite, por ejemplo:
+# 'allowed_origins' => [
+#     'https://silly-medovik-eb3dd5.netlify.app',
+#     'http://localhost:5173',
+# ],
